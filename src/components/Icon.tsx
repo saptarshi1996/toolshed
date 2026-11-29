@@ -27,6 +27,20 @@ const paths = {
       <path d="M2.5 6.5h11M6.5 3v10" />
     </>
   ),
+  // Angle brackets around a dot: text turned into encoded data.
+  base64: (
+    <>
+      <path d="M5.5 4 2 8l3.5 4M10.5 4 14 8l-3.5 4" />
+      <path d="M8 7.5v1" />
+    </>
+  ),
+  // Angle brackets around a dot, pointing back: encoded data turned into text.
+  decode: (
+    <>
+      <path d="M5.5 4 2 8l3.5 4M10.5 4 14 8l-3.5 4" />
+      <path d="M6.5 8h3" />
+    </>
+  ),
 }
 
 export type IconName = keyof typeof paths

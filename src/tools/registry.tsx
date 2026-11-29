@@ -56,6 +56,27 @@ export const groups: ToolGroup[] = [
       },
     ],
   },
+  {
+    id: 'text',
+    name: 'TEXT',
+    glyph: 'Aa',
+    tools: [
+      {
+        id: 'base64',
+        name: 'Base64',
+        path: '/base64',
+        icon: 'base64',
+        component: lazy(() => import('./text/Base64').then((m) => ({ default: m.Base64 }))),
+      },
+      {
+        id: 'base64-decode',
+        name: 'Decode Base64',
+        path: '/base64-decode',
+        icon: 'decode',
+        component: lazy(() => import('./text/Base64Decode').then((m) => ({ default: m.Base64Decode }))),
+      },
+    ],
+  },
 ]
 
 export const allTools = groups.flatMap((group) => group.tools.map((tool) => ({ group, tool })))
