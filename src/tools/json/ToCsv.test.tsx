@@ -51,7 +51,8 @@ describe('ToCsv', () => {
     const rows = Array.from({ length: 60_000 }, (_, i) => ({ id: i, name: `user ${i}` }))
     upload(JSON.stringify(rows), 'big.json')
     await waitFor(() => expect(screen.getByText(/Large file/)).toBeInTheDocument(), { timeout: 5000 })
-    expect(getEditor('JSON input').state.readOnly).toBe(true)
+    // The editor applies readOnly and the preview slice in an effect after the label renders.
+    await waitFor(() => expect(getEditor('JSON input').state.readOnly).toBe(true))
     expect(getEditorText('JSON input').length).toBeLessThanOrEqual(100_000)
     await waitFor(() => expect(screen.getByText('60,000 rows · 2 columns')).toBeInTheDocument())
     expect(screen.getByText(/Showing the first 200 of 60,000 rows/)).toBeInTheDocument()
