@@ -50,6 +50,13 @@ const paths = {
   ),
   // Indented lines: a tidied document.
   format: <path d="M2.5 3.5h11M5.5 6.5h8M5.5 9.5h6M2.5 12.5h11" />,
+  // A clock face.
+  clock: (
+    <>
+      <circle cx="8" cy="8" r="5.5" />
+      <path d="M8 5v3l2 1.5" />
+    </>
+  ),
 }
 
 export type IconName = keyof typeof paths

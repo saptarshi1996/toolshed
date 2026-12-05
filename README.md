@@ -16,6 +16,7 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | TEXT  | Base64 | `/base64` | Available |
 | TEXT  | Decode Base64 | `/base64-decode` | Available |
 | AUTH  | JWT | `/jwt` | Available |
+| TIME  | Timestamp | `/timestamp` | Available |
 
 More JSON tools (such as query) and other groups are planned.
 
@@ -78,6 +79,14 @@ Paste a token and read its header and payload.
 - A leading `Bearer ` and stray line breaks are ignored.
 - `iat`, `nbf` and `exp` are shown as local dates, with a badge saying whether the token has expired.
 - The signature is **not** verified, and encrypted tokens (JWE) cannot be read.
+
+### Timestamp
+
+Convert between Unix timestamps and dates.
+
+- Seconds, milliseconds, microseconds and nanoseconds are told apart by size.
+- ISO 8601 dates are accepted. A date with no time is midnight UTC, and a time with no offset is local.
+- Results show both Unix forms, ISO, UTC, local time and how long ago it was, each with a Copy button.
 
 ## Getting started
 

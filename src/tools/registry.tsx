@@ -98,6 +98,20 @@ export const groups: ToolGroup[] = [
       },
     ],
   },
+  {
+    id: 'time',
+    name: 'TIME',
+    glyph: '12',
+    tools: [
+      {
+        id: 'timestamp',
+        name: 'Timestamp',
+        path: '/timestamp',
+        icon: 'clock',
+        component: lazy(() => import('./time/Timestamp').then((m) => ({ default: m.Timestamp }))),
+      },
+    ],
+  },
 ]
 
 export const allTools = groups.flatMap((group) => group.tools.map((tool) => ({ group, tool })))
