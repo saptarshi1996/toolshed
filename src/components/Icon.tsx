@@ -48,6 +48,8 @@ const paths = {
       <path d="M7.75 8H14M11.5 8v2.5M14 8v2" />
     </>
   ),
+  // Indented lines: a tidied document.
+  format: <path d="M2.5 3.5h11M5.5 6.5h8M5.5 9.5h6M2.5 12.5h11" />,
 }
 
 export type IconName = keyof typeof paths

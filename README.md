@@ -9,6 +9,7 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | Group | Tool | Path | Status |
 | ----- | ---- | ---- | ------ |
 | JSON  | Compare | `/compare` | Available |
+| JSON  | Format | `/format` | Available |
 | JSON  | Stringify | `/stringify` | Available |
 | JSON  | Parse | `/parse` | Available |
 | JSON  | To CSV | `/to-csv` | Available |
@@ -16,7 +17,7 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | TEXT  | Decode Base64 | `/base64-decode` | Available |
 | AUTH  | JWT | `/jwt` | Available |
 
-More JSON tools (format, minify, query, validate) and other groups are planned.
+More JSON tools (such as query) and other groups are planned.
 
 ### JSON Compare
 
@@ -27,6 +28,14 @@ Paste JSON on each side and see exactly what was added, removed, or changed.
 - Changed lines are tinted in both editors, and every difference is listed below with its old and new value.
 - Invalid JSON is reported with the line and message, instead of failing silently.
 - Format and Clear buttons on each side, an option to ignore array order, and a filter for the list of differences.
+
+### JSON Format
+
+Validate JSON, then indent it or minify it.
+
+- Indent with 2 spaces, 4 spaces or tabs, or minify to one line.
+- It works on the text, so key order and number precision are untouched.
+- Invalid JSON is reported with its line and message.
 
 ### JSON Stringify
 

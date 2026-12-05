@@ -34,6 +34,13 @@ export const groups: ToolGroup[] = [
         component: lazy(() => import('./json/Compare').then((m) => ({ default: m.Compare }))),
       },
       {
+        id: 'format',
+        name: 'Format',
+        path: '/format',
+        icon: 'format',
+        component: lazy(() => import('./json/Format').then((m) => ({ default: m.Format }))),
+      },
+      {
         id: 'stringify',
         name: 'Stringify',
         path: '/stringify',
