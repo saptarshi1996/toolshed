@@ -1,0 +1,78 @@
+/* Header and payload share the right-hand column of the usual two panes. */
+.jwt-output {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.jwt-header {
+  flex: 2;
+}
+
+.jwt-payload {
+  flex: 5;
+}
+
+.jwt-error {
+  margin: 0;
+  padding: 7px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--fill);
+  color: var(--del);
+  font-size: 12px;
+}
+
+.jwt-claims {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding: 8px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--fill);
+  font-size: 12px;
+}
+
+.jwt-claims dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0;
+}
+
+.jwt-claims dl div {
+  display: flex;
+  gap: 6px;
+}
+
+.jwt-claims dt {
+  color: var(--text3);
+}
+
+.jwt-claims dd {
+  margin: 0;
+}
+
+.jwt-status {
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.jwt-status-active { background: var(--add-bg); color: var(--add); }
+.jwt-status-expired { background: var(--del-bg); color: var(--del); }
+.jwt-status-not-yet-valid { background: var(--chg-bg); color: var(--chg); }
+.jwt-status-no-expiry { background: var(--fill-strong); color: var(--text2); }
+
+/* Stacked: the page scrolls, so each pane takes its own height instead of a share of the column. */
+@media (max-width: 1100px) {
+  .jwt-output .pane {
+    flex: none;
+  }
+
+  .jwt-output .jwt-header {
+    height: 180px;
+  }
+}

@@ -41,6 +41,13 @@ const paths = {
       <path d="M6.5 8h3" />
     </>
   ),
+  // A key: what a token unlocks.
+  jwt: (
+    <>
+      <circle cx="5" cy="8" r="2.75" />
+      <path d="M7.75 8H14M11.5 8v2.5M14 8v2" />
+    </>
+  ),
 }
 
 export type IconName = keyof typeof paths

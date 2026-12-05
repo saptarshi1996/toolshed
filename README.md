@@ -12,6 +12,9 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | JSON  | Stringify | `/stringify` | Available |
 | JSON  | Parse | `/parse` | Available |
 | JSON  | To CSV | `/to-csv` | Available |
+| TEXT  | Base64 | `/base64` | Available |
+| TEXT  | Decode Base64 | `/base64-decode` | Available |
+| AUTH  | JWT | `/jwt` | Available |
 
 More JSON tools (format, minify, query, validate) and other groups are planned.
 
@@ -51,6 +54,21 @@ Paste JSON or upload a file, check the CSV, and download it.
 - Uploaded files (also by drag and drop) are cleaned first: byte-order mark, UTF-16, comments, trailing commas, and JSON Lines are handled, and a note says what was changed.
 - Files over about 1 MB open as a read-only preview of their start instead of freezing the editor; the whole file is still converted. The CSV pane previews the first 200 rows, while Copy and Download include every row. Uploads are limited to 100 MB.
 - Download writes UTF-8 with a byte-order mark so Excel reads it correctly, named after the uploaded file.
+
+### Base64
+
+Encode text as Base64, or decode it back.
+
+- Text is treated as UTF-8, so any character is safe.
+- Decoding accepts standard and URL-safe Base64, with or without padding.
+
+### JWT
+
+Paste a token and read its header and payload.
+
+- A leading `Bearer ` and stray line breaks are ignored.
+- `iat`, `nbf` and `exp` are shown as local dates, with a badge saying whether the token has expired.
+- The signature is **not** verified, and encrypted tokens (JWE) cannot be read.
 
 ## Getting started
 

@@ -77,6 +77,20 @@ export const groups: ToolGroup[] = [
       },
     ],
   },
+  {
+    id: 'auth',
+    name: 'AUTH',
+    glyph: 'ID',
+    tools: [
+      {
+        id: 'jwt',
+        name: 'JWT',
+        path: '/jwt',
+        icon: 'jwt',
+        component: lazy(() => import('./auth/Jwt').then((m) => ({ default: m.Jwt }))),
+      },
+    ],
+  },
 ]
 
 export const allTools = groups.flatMap((group) => group.tools.map((tool) => ({ group, tool })))
