@@ -82,6 +82,13 @@ export const groups: ToolGroup[] = [
         icon: 'decode',
         component: lazy(() => import('./text/Base64Decode').then((m) => ({ default: m.Base64Decode }))),
       },
+      {
+        id: 'url',
+        name: 'URL',
+        path: '/url',
+        icon: 'url',
+        component: lazy(() => import('./text/Url').then((m) => ({ default: m.Url }))),
+      },
     ],
   },
   {

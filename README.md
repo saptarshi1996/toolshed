@@ -15,6 +15,7 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | JSON  | To CSV | `/to-csv` | Available |
 | TEXT  | Base64 | `/base64` | Available |
 | TEXT  | Decode Base64 | `/base64-decode` | Available |
+| TEXT  | URL | `/url` | Available |
 | AUTH  | JWT | `/jwt` | Available |
 | TIME  | Timestamp | `/timestamp` | Available |
 
@@ -71,6 +72,14 @@ Encode text as Base64, or decode it back.
 
 - Text is treated as UTF-8, so any character is safe.
 - Decoding accepts standard and URL-safe Base64, with or without padding.
+
+### URL
+
+Percent-encode or decode text.
+
+- **Component** is for a single value, such as a query parameter.
+- **Full URL** keeps separators such as `/`, `?` and `&`.
+- A `+` is left as it is when decoding, not turned into a space.
 
 ### JWT
 

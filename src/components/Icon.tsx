@@ -57,6 +57,13 @@ const paths = {
       <path d="M8 5v3l2 1.5" />
     </>
   ),
+  // Two links of a chain.
+  url: (
+    <>
+      <path d="M7 5.5 8.5 4a2.5 2.5 0 0 1 3.5 3.5L10.5 9" />
+      <path d="M9 10.5 7.5 12A2.5 2.5 0 0 1 4 8.5L5.5 7M6.5 9.5l3-3" />
+    </>
+  ),
 }
 
 export type IconName = keyof typeof paths
