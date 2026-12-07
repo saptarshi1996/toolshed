@@ -13,6 +13,7 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | JSON  | Stringify | `/stringify` | Available |
 | JSON  | Parse | `/parse` | Available |
 | JSON  | To CSV | `/to-csv` | Available |
+| JSON  | From CSV | `/from-csv` | Available |
 | TEXT  | Base64 | `/base64` | Available |
 | TEXT  | Decode Base64 | `/base64-decode` | Available |
 | TEXT  | URL | `/url` | Available |
@@ -67,6 +68,14 @@ Paste JSON or upload a file, check the CSV, and download it.
 - Uploaded files (also by drag and drop) are cleaned first: byte-order mark, UTF-16, comments, trailing commas, and JSON Lines are handled, and a note says what was changed.
 - Files over about 1 MB open as a read-only preview of their start instead of freezing the editor; the whole file is still converted. The CSV pane previews the first 200 rows, while Copy and Download include every row. Uploads are limited to 100 MB.
 - Download writes UTF-8 with a byte-order mark so Excel reads it correctly, named after the uploaded file.
+
+### CSV to JSON
+
+Paste CSV with a header row and get an array of objects.
+
+- Commas, semicolons and tabs are detected from the header. Quoted values may hold delimiters, quotes and line breaks.
+- Numbers, booleans and `null` are typed only when nothing is lost, so `007`, `1.50` and very long IDs stay strings. This can be switched off.
+- Short rows are filled with empty strings. Extra values, repeated column names and unclosed quotes are reported with their line.
 
 ### Base64
 

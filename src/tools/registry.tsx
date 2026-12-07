@@ -61,6 +61,13 @@ export const groups: ToolGroup[] = [
         icon: 'csv',
         component: lazy(() => import('./json/ToCsv').then((m) => ({ default: m.ToCsv }))),
       },
+      {
+        id: 'from-csv',
+        name: 'From CSV',
+        path: '/from-csv',
+        icon: 'braces',
+        component: lazy(() => import('./json/FromCsv').then((m) => ({ default: m.FromCsv }))),
+      },
     ],
   },
   {

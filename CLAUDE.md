@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Toolshed is a browser-only developer toolbox with a clean UI. Nothing the user pastes leaves the browser. JSON Compare, Stringify, Parse and To CSV exist so far. More JSON tools and other groups are planned (see `README.md`).
+Toolshed is a browser-only developer toolbox with a clean UI. Nothing the user pastes leaves the browser. It has JSON, TEXT, AUTH, TIME and GENERATE tool groups (listed in `README.md`).
 
 ## Commands
 

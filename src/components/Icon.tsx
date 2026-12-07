@@ -73,6 +73,13 @@ const paths = {
   ),
   // A number sign: a digest.
   hash: <path d="M6.5 2.5 5 13.5M11 2.5 9.5 13.5M3 6h10.5M2.5 10H13" />,
+  // Braces: rows turned into a document.
+  braces: (
+    <>
+      <path d="M6 2.5c-3 0-1 5.5-3.5 5.5C5 8 3 13.5 6 13.5" />
+      <path d="M10 2.5c3 0 1 5.5 3.5 5.5C11 8 13 13.5 10 13.5" />
+    </>
+  ),
 }
 
 export type IconName = keyof typeof paths
