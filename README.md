@@ -18,6 +18,8 @@ Everything runs in the browser. Nothing you paste is sent to a server.
 | TEXT  | URL | `/url` | Available |
 | AUTH  | JWT | `/jwt` | Available |
 | TIME  | Timestamp | `/timestamp` | Available |
+| GENERATE | UUID | `/uuid` | Available |
+| GENERATE | Hash | `/hash` | Available |
 
 More JSON tools (such as query) and other groups are planned.
 
@@ -96,6 +98,19 @@ Convert between Unix timestamps and dates.
 - Seconds, milliseconds, microseconds and nanoseconds are told apart by size.
 - ISO 8601 dates are accepted. A date with no time is midnight UTC, and a time with no offset is local.
 - Results show both Unix forms, ISO, UTC, local time and how long ago it was, each with a Copy button.
+
+### UUID
+
+Generate up to 1000 UUIDs at once.
+
+- Version 4 is random. Version 7 starts with the time, so a batch sorts in the order it was made.
+
+### Hash
+
+See the SHA-1, SHA-256, SHA-384 and SHA-512 digests of some text.
+
+- Text is hashed as UTF-8 with the browser's Web Crypto, which needs HTTPS or localhost.
+- The editor uses `\n` line breaks, so pasted Windows text can hash differently from the original file.
 
 ## Getting started
 

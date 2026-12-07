@@ -119,6 +119,27 @@ export const groups: ToolGroup[] = [
       },
     ],
   },
+  {
+    id: 'generate',
+    name: 'GENERATE',
+    glyph: '#',
+    tools: [
+      {
+        id: 'uuid',
+        name: 'UUID',
+        path: '/uuid',
+        icon: 'uuid',
+        component: lazy(() => import('./generate/Uuid').then((m) => ({ default: m.Uuid }))),
+      },
+      {
+        id: 'hash',
+        name: 'Hash',
+        path: '/hash',
+        icon: 'hash',
+        component: lazy(() => import('./generate/Hash').then((m) => ({ default: m.Hash }))),
+      },
+    ],
+  },
 ]
 
 export const allTools = groups.flatMap((group) => group.tools.map((tool) => ({ group, tool })))

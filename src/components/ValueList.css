@@ -28,6 +28,13 @@
   font: 13px var(--mono);
 }
 
+.field-count {
+  flex: none;
+  width: 84px;
+  min-width: 0;
+  padding-block: 4px;
+}
+
 .field-note {
   margin: 0;
   padding: 0 18px 12px;

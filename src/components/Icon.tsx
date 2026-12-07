@@ -64,6 +64,15 @@ const paths = {
       <path d="M9 10.5 7.5 12A2.5 2.5 0 0 1 4 8.5L5.5 7M6.5 9.5l3-3" />
     </>
   ),
+  // A die: something made at random.
+  uuid: (
+    <>
+      <rect x="2.5" y="2.5" width="11" height="11" rx="2.5" />
+      <path d="M5.5 5.5h.01M8 8h.01M10.5 10.5h.01" />
+    </>
+  ),
+  // A number sign: a digest.
+  hash: <path d="M6.5 2.5 5 13.5M11 2.5 9.5 13.5M3 6h10.5M2.5 10H13" />,
 }
 
 export type IconName = keyof typeof paths

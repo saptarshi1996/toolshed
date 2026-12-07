@@ -135,6 +135,11 @@
   box-shadow: var(--shadow);
 }
 
+/* A pane on its own, taking the rest of the page. */
+.pane-fill {
+  flex: 1;
+}
+
 .pane-head {
   display: flex;
   align-items: center;
@@ -249,5 +254,9 @@
 
   .pane {
     height: clamp(280px, 44vh, 480px);
+  }
+
+  .pane-fill {
+    flex: none;
   }
 }
